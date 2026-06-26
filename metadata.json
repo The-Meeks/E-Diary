@@ -1,0 +1,6 @@
+{
+  "name": "Personal E-Diary",
+  "description": "A secure, features-rich digital journal to write daily entries, manage tasks, set goals, organize by category/tags, and track statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
